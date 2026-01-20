@@ -1,0 +1,734 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		3B31B1F32F2000DB006B9DE9 /* MapPresentation in Frameworks */ = {isa = PBXBuildFile; productRef = 3B31B1F22F2000DB006B9DE9 /* MapPresentation */; };
+		3B31B1F52F2000DB006B9DE9 /* SaveData in Frameworks */ = {isa = PBXBuildFile; productRef = 3B31B1F42F2000DB006B9DE9 /* SaveData */; };
+		3B31B1F72F2000DB006B9DE9 /* SaveDomain in Frameworks */ = {isa = PBXBuildFile; productRef = 3B31B1F62F2000DB006B9DE9 /* SaveDomain */; };
+		3B31B1F92F2000DB006B9DE9 /* SavePresentation in Frameworks */ = {isa = PBXBuildFile; productRef = 3B31B1F82F2000DB006B9DE9 /* SavePresentation */; };
+		3B35D0A62F1EB99F000DAE4E /* CoreData in Frameworks */ = {isa = PBXBuildFile; productRef = 3B35D0A52F1EB99F000DAE4E /* CoreData */; };
+		3B7EE9E42F1E938C00F667B6 /* MapSnapApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3B7EE9E32F1E938C00F667B6 /* MapSnapApp.swift */; };
+		3B7EE9EA2F1E938E00F667B6 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 3B7EE9E92F1E938E00F667B6 /* Assets.xcassets */; };
+		3B7EE9EE2F1E938E00F667B6 /* Preview Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 3B7EE9ED2F1E938E00F667B6 /* Preview Assets.xcassets */; };
+		3B7EE9F82F1E938E00F667B6 /* MapSnapTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3B7EE9F72F1E938E00F667B6 /* MapSnapTests.swift */; };
+		3B7EEA022F1E938E00F667B6 /* MapSnapUITests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3B7EEA012F1E938E00F667B6 /* MapSnapUITests.swift */; };
+		3B7EEA042F1E938E00F667B6 /* MapSnapUITestsLaunchTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3B7EEA032F1E938E00F667B6 /* MapSnapUITestsLaunchTests.swift */; };
+		3BAFF3822F1EC8BA00AC3B53 /* MapData in Frameworks */ = {isa = PBXBuildFile; productRef = 3BAFF3812F1EC8BA00AC3B53 /* MapData */; };
+		3BAFF3842F1EC8C100AC3B53 /* MapDomain in Frameworks */ = {isa = PBXBuildFile; productRef = 3BAFF3832F1EC8C100AC3B53 /* MapDomain */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		3B7EE9F42F1E938E00F667B6 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 3B7EE9D82F1E938B00F667B6 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 3B7EE9DF2F1E938C00F667B6;
+			remoteInfo = MapSnap;
+		};
+		3B7EE9FE2F1E938E00F667B6 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 3B7EE9D82F1E938B00F667B6 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 3B7EE9DF2F1E938C00F667B6;
+			remoteInfo = MapSnap;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		3B229FF52F1FFF0500395442 /* SaveData */ = {isa = PBXFileReference; lastKnownFileType = wrapper; path = SaveData; sourceTree = "<group>"; };
+		3B229FF62F1FFFAB00395442 /* SaveDomain */ = {isa = PBXFileReference; lastKnownFileType = wrapper; path = SaveDomain; sourceTree = "<group>"; };
+		3B229FF72F1FFFAB00395442 /* SavePresentation */ = {isa = PBXFileReference; lastKnownFileType = wrapper; path = SavePresentation; sourceTree = "<group>"; };
+		3B31B1F12F200068006B9DE9 /* MapPresentation */ = {isa = PBXFileReference; lastKnownFileType = wrapper; path = MapPresentation; sourceTree = "<group>"; };
+		3B5F2B8F2F1EB91B00EF117E /* CoreData */ = {isa = PBXFileReference; lastKnownFileType = wrapper; path = CoreData; sourceTree = "<group>"; };
+		3B7EE9E02F1E938C00F667B6 /* MapSnap.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = MapSnap.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		3B7EE9E32F1E938C00F667B6 /* MapSnapApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MapSnapApp.swift; sourceTree = "<group>"; };
+		3B7EE9E92F1E938E00F667B6 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		3B7EE9EB2F1E938E00F667B6 /* MapSnap.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = MapSnap.entitlements; sourceTree = "<group>"; };
+		3B7EE9ED2F1E938E00F667B6 /* Preview Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = "Preview Assets.xcassets"; sourceTree = "<group>"; };
+		3B7EE9F32F1E938E00F667B6 /* MapSnapTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = MapSnapTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		3B7EE9F72F1E938E00F667B6 /* MapSnapTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MapSnapTests.swift; sourceTree = "<group>"; };
+		3B7EE9FD2F1E938E00F667B6 /* MapSnapUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = MapSnapUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		3B7EEA012F1E938E00F667B6 /* MapSnapUITests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MapSnapUITests.swift; sourceTree = "<group>"; };
+		3B7EEA032F1E938E00F667B6 /* MapSnapUITestsLaunchTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MapSnapUITestsLaunchTests.swift; sourceTree = "<group>"; };
+		3BF4B6D12F1EBFF9008B0BE9 /* MapData */ = {isa = PBXFileReference; lastKnownFileType = wrapper; path = MapData; sourceTree = "<group>"; };
+		3BF4B6D22F1EBFF9008B0BE9 /* MapDomain */ = {isa = PBXFileReference; lastKnownFileType = wrapper; path = MapDomain; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		3B7EE9DD2F1E938C00F667B6 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				3B35D0A62F1EB99F000DAE4E /* CoreData in Frameworks */,
+				3B31B1F52F2000DB006B9DE9 /* SaveData in Frameworks */,
+				3B31B1F32F2000DB006B9DE9 /* MapPresentation in Frameworks */,
+				3B31B1F72F2000DB006B9DE9 /* SaveDomain in Frameworks */,
+				3BAFF3822F1EC8BA00AC3B53 /* MapData in Frameworks */,
+				3B31B1F92F2000DB006B9DE9 /* SavePresentation in Frameworks */,
+				3BAFF3842F1EC8C100AC3B53 /* MapDomain in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		3B7EE9F02F1E938E00F667B6 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		3B7EE9FA2F1E938E00F667B6 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		3B31B1FA2F20013E006B9DE9 /* Features */ = {
+			isa = PBXGroup;
+			children = (
+				3B475AEE2F1E9DD100455906 /* SaveMemory */,
+				3B41DF452F1E9C3B00C50BBA /* Map */,
+			);
+			path = Features;
+			sourceTree = "<group>";
+		};
+		3B35D0A72F1EB9AC000DAE4E /* Core */ = {
+			isa = PBXGroup;
+			children = (
+				3B5F2B8F2F1EB91B00EF117E /* CoreData */,
+			);
+			path = Core;
+			sourceTree = "<group>";
+		};
+		3B41DF452F1E9C3B00C50BBA /* Map */ = {
+			isa = PBXGroup;
+			children = (
+				3B31B1F12F200068006B9DE9 /* MapPresentation */,
+				3BF4B6D22F1EBFF9008B0BE9 /* MapDomain */,
+				3BF4B6D12F1EBFF9008B0BE9 /* MapData */,
+			);
+			path = Map;
+			sourceTree = "<group>";
+		};
+		3B475AEE2F1E9DD100455906 /* SaveMemory */ = {
+			isa = PBXGroup;
+			children = (
+				3B229FF62F1FFFAB00395442 /* SaveDomain */,
+				3B229FF72F1FFFAB00395442 /* SavePresentation */,
+				3B229FF52F1FFF0500395442 /* SaveData */,
+			);
+			path = SaveMemory;
+			sourceTree = "<group>";
+		};
+		3B7EE9D72F1E938B00F667B6 = {
+			isa = PBXGroup;
+			children = (
+				3BB09B572F1E973900E8ABE3 /* Modules */,
+				3B7EE9E22F1E938C00F667B6 /* MapSnap */,
+				3B7EE9F62F1E938E00F667B6 /* MapSnapTests */,
+				3B7EEA002F1E938E00F667B6 /* MapSnapUITests */,
+				3B7EE9E12F1E938C00F667B6 /* Products */,
+				3BB09B542F1E942800E8ABE3 /* Frameworks */,
+			);
+			sourceTree = "<group>";
+		};
+		3B7EE9E12F1E938C00F667B6 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				3B7EE9E02F1E938C00F667B6 /* MapSnap.app */,
+				3B7EE9F32F1E938E00F667B6 /* MapSnapTests.xctest */,
+				3B7EE9FD2F1E938E00F667B6 /* MapSnapUITests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		3B7EE9E22F1E938C00F667B6 /* MapSnap */ = {
+			isa = PBXGroup;
+			children = (
+				3B7EE9E32F1E938C00F667B6 /* MapSnapApp.swift */,
+				3B7EE9E92F1E938E00F667B6 /* Assets.xcassets */,
+				3B7EE9EB2F1E938E00F667B6 /* MapSnap.entitlements */,
+				3B7EE9EC2F1E938E00F667B6 /* Preview Content */,
+			);
+			path = MapSnap;
+			sourceTree = "<group>";
+		};
+		3B7EE9EC2F1E938E00F667B6 /* Preview Content */ = {
+			isa = PBXGroup;
+			children = (
+				3B7EE9ED2F1E938E00F667B6 /* Preview Assets.xcassets */,
+			);
+			path = "Preview Content";
+			sourceTree = "<group>";
+		};
+		3B7EE9F62F1E938E00F667B6 /* MapSnapTests */ = {
+			isa = PBXGroup;
+			children = (
+				3B7EE9F72F1E938E00F667B6 /* MapSnapTests.swift */,
+			);
+			path = MapSnapTests;
+			sourceTree = "<group>";
+		};
+		3B7EEA002F1E938E00F667B6 /* MapSnapUITests */ = {
+			isa = PBXGroup;
+			children = (
+				3B7EEA012F1E938E00F667B6 /* MapSnapUITests.swift */,
+				3B7EEA032F1E938E00F667B6 /* MapSnapUITestsLaunchTests.swift */,
+			);
+			path = MapSnapUITests;
+			sourceTree = "<group>";
+		};
+		3BB09B542F1E942800E8ABE3 /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+		3BB09B572F1E973900E8ABE3 /* Modules */ = {
+			isa = PBXGroup;
+			children = (
+				3B31B1FA2F20013E006B9DE9 /* Features */,
+				3B35D0A72F1EB9AC000DAE4E /* Core */,
+			);
+			path = Modules;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		3B7EE9DF2F1E938C00F667B6 /* MapSnap */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 3B7EEA072F1E938E00F667B6 /* Build configuration list for PBXNativeTarget "MapSnap" */;
+			buildPhases = (
+				3B7EE9DC2F1E938C00F667B6 /* Sources */,
+				3B7EE9DD2F1E938C00F667B6 /* Frameworks */,
+				3B7EE9DE2F1E938C00F667B6 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = MapSnap;
+			packageProductDependencies = (
+				3B35D0A52F1EB99F000DAE4E /* CoreData */,
+				3BAFF3812F1EC8BA00AC3B53 /* MapData */,
+				3BAFF3832F1EC8C100AC3B53 /* MapDomain */,
+				3B31B1F22F2000DB006B9DE9 /* MapPresentation */,
+				3B31B1F42F2000DB006B9DE9 /* SaveData */,
+				3B31B1F62F2000DB006B9DE9 /* SaveDomain */,
+				3B31B1F82F2000DB006B9DE9 /* SavePresentation */,
+			);
+			productName = MapSnap;
+			productReference = 3B7EE9E02F1E938C00F667B6 /* MapSnap.app */;
+			productType = "com.apple.product-type.application";
+		};
+		3B7EE9F22F1E938E00F667B6 /* MapSnapTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 3B7EEA0A2F1E938E00F667B6 /* Build configuration list for PBXNativeTarget "MapSnapTests" */;
+			buildPhases = (
+				3B7EE9EF2F1E938E00F667B6 /* Sources */,
+				3B7EE9F02F1E938E00F667B6 /* Frameworks */,
+				3B7EE9F12F1E938E00F667B6 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				3B7EE9F52F1E938E00F667B6 /* PBXTargetDependency */,
+			);
+			name = MapSnapTests;
+			productName = MapSnapTests;
+			productReference = 3B7EE9F32F1E938E00F667B6 /* MapSnapTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		3B7EE9FC2F1E938E00F667B6 /* MapSnapUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 3B7EEA0D2F1E938E00F667B6 /* Build configuration list for PBXNativeTarget "MapSnapUITests" */;
+			buildPhases = (
+				3B7EE9F92F1E938E00F667B6 /* Sources */,
+				3B7EE9FA2F1E938E00F667B6 /* Frameworks */,
+				3B7EE9FB2F1E938E00F667B6 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				3B7EE9FF2F1E938E00F667B6 /* PBXTargetDependency */,
+			);
+			name = MapSnapUITests;
+			productName = MapSnapUITests;
+			productReference = 3B7EE9FD2F1E938E00F667B6 /* MapSnapUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		3B7EE9D82F1E938B00F667B6 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1520;
+				LastUpgradeCheck = 1520;
+				TargetAttributes = {
+					3B7EE9DF2F1E938C00F667B6 = {
+						CreatedOnToolsVersion = 15.2;
+					};
+					3B7EE9F22F1E938E00F667B6 = {
+						CreatedOnToolsVersion = 15.2;
+						TestTargetID = 3B7EE9DF2F1E938C00F667B6;
+					};
+					3B7EE9FC2F1E938E00F667B6 = {
+						CreatedOnToolsVersion = 15.2;
+						TestTargetID = 3B7EE9DF2F1E938C00F667B6;
+					};
+				};
+			};
+			buildConfigurationList = 3B7EE9DB2F1E938B00F667B6 /* Build configuration list for PBXProject "MapSnap" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 3B7EE9D72F1E938B00F667B6;
+			productRefGroup = 3B7EE9E12F1E938C00F667B6 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				3B7EE9DF2F1E938C00F667B6 /* MapSnap */,
+				3B7EE9F22F1E938E00F667B6 /* MapSnapTests */,
+				3B7EE9FC2F1E938E00F667B6 /* MapSnapUITests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		3B7EE9DE2F1E938C00F667B6 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				3B7EE9EE2F1E938E00F667B6 /* Preview Assets.xcassets in Resources */,
+				3B7EE9EA2F1E938E00F667B6 /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		3B7EE9F12F1E938E00F667B6 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		3B7EE9FB2F1E938E00F667B6 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		3B7EE9DC2F1E938C00F667B6 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				3B7EE9E42F1E938C00F667B6 /* MapSnapApp.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		3B7EE9EF2F1E938E00F667B6 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				3B7EE9F82F1E938E00F667B6 /* MapSnapTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		3B7EE9F92F1E938E00F667B6 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				3B7EEA022F1E938E00F667B6 /* MapSnapUITests.swift in Sources */,
+				3B7EEA042F1E938E00F667B6 /* MapSnapUITestsLaunchTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		3B7EE9F52F1E938E00F667B6 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 3B7EE9DF2F1E938C00F667B6 /* MapSnap */;
+			targetProxy = 3B7EE9F42F1E938E00F667B6 /* PBXContainerItemProxy */;
+		};
+		3B7EE9FF2F1E938E00F667B6 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 3B7EE9DF2F1E938C00F667B6 /* MapSnap */;
+			targetProxy = 3B7EE9FE2F1E938E00F667B6 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		3B7EEA052F1E938E00F667B6 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		3B7EEA062F1E938E00F667B6 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SWIFT_COMPILATION_MODE = wholemodule;
+			};
+			name = Release;
+		};
+		3B7EEA082F1E938E00F667B6 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = MapSnap/MapSnap.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_ASSET_PATHS = "\"MapSnap/Preview Content\"";
+				DEVELOPMENT_TEAM = U9F9QJSNTF;
+				ENABLE_HARDENED_RUNTIME = YES;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				"INFOPLIST_KEY_UIApplicationSceneManifest_Generation[sdk=iphoneos*]" = YES;
+				"INFOPLIST_KEY_UIApplicationSceneManifest_Generation[sdk=iphonesimulator*]" = YES;
+				"INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents[sdk=iphoneos*]" = YES;
+				"INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents[sdk=iphonesimulator*]" = YES;
+				"INFOPLIST_KEY_UILaunchScreen_Generation[sdk=iphoneos*]" = YES;
+				"INFOPLIST_KEY_UILaunchScreen_Generation[sdk=iphonesimulator*]" = YES;
+				"INFOPLIST_KEY_UIStatusBarStyle[sdk=iphoneos*]" = UIStatusBarStyleDefault;
+				"INFOPLIST_KEY_UIStatusBarStyle[sdk=iphonesimulator*]" = UIStatusBarStyleDefault;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				IPHONEOS_DEPLOYMENT_TARGET = 17.2;
+				LD_RUNPATH_SEARCH_PATHS = "@executable_path/Frameworks";
+				"LD_RUNPATH_SEARCH_PATHS[sdk=macosx*]" = "@executable_path/../Frameworks";
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = tunc.MapSnap;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = auto;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator macosx";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		3B7EEA092F1E938E00F667B6 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = MapSnap/MapSnap.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_ASSET_PATHS = "\"MapSnap/Preview Content\"";
+				DEVELOPMENT_TEAM = U9F9QJSNTF;
+				ENABLE_HARDENED_RUNTIME = YES;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				"INFOPLIST_KEY_UIApplicationSceneManifest_Generation[sdk=iphoneos*]" = YES;
+				"INFOPLIST_KEY_UIApplicationSceneManifest_Generation[sdk=iphonesimulator*]" = YES;
+				"INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents[sdk=iphoneos*]" = YES;
+				"INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents[sdk=iphonesimulator*]" = YES;
+				"INFOPLIST_KEY_UILaunchScreen_Generation[sdk=iphoneos*]" = YES;
+				"INFOPLIST_KEY_UILaunchScreen_Generation[sdk=iphonesimulator*]" = YES;
+				"INFOPLIST_KEY_UIStatusBarStyle[sdk=iphoneos*]" = UIStatusBarStyleDefault;
+				"INFOPLIST_KEY_UIStatusBarStyle[sdk=iphonesimulator*]" = UIStatusBarStyleDefault;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				IPHONEOS_DEPLOYMENT_TARGET = 17.2;
+				LD_RUNPATH_SEARCH_PATHS = "@executable_path/Frameworks";
+				"LD_RUNPATH_SEARCH_PATHS[sdk=macosx*]" = "@executable_path/../Frameworks";
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = tunc.MapSnap;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = auto;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator macosx";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		3B7EEA0B2F1E938E00F667B6 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = U9F9QJSNTF;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.2;
+				MACOSX_DEPLOYMENT_TARGET = 13.7;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = tunc.MapSnapTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = auto;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator macosx";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/MapSnap.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/MapSnap";
+			};
+			name = Debug;
+		};
+		3B7EEA0C2F1E938E00F667B6 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = U9F9QJSNTF;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.2;
+				MACOSX_DEPLOYMENT_TARGET = 13.7;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = tunc.MapSnapTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = auto;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator macosx";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/MapSnap.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/MapSnap";
+			};
+			name = Release;
+		};
+		3B7EEA0E2F1E938E00F667B6 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = U9F9QJSNTF;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.2;
+				MACOSX_DEPLOYMENT_TARGET = 13.7;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = tunc.MapSnapUITests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = auto;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator macosx";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = MapSnap;
+			};
+			name = Debug;
+		};
+		3B7EEA0F2F1E938E00F667B6 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = U9F9QJSNTF;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.2;
+				MACOSX_DEPLOYMENT_TARGET = 13.7;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = tunc.MapSnapUITests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = auto;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator macosx";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = MapSnap;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		3B7EE9DB2F1E938B00F667B6 /* Build configuration list for PBXProject "MapSnap" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				3B7EEA052F1E938E00F667B6 /* Debug */,
+				3B7EEA062F1E938E00F667B6 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		3B7EEA072F1E938E00F667B6 /* Build configuration list for PBXNativeTarget "MapSnap" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				3B7EEA082F1E938E00F667B6 /* Debug */,
+				3B7EEA092F1E938E00F667B6 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		3B7EEA0A2F1E938E00F667B6 /* Build configuration list for PBXNativeTarget "MapSnapTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				3B7EEA0B2F1E938E00F667B6 /* Debug */,
+				3B7EEA0C2F1E938E00F667B6 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		3B7EEA0D2F1E938E00F667B6 /* Build configuration list for PBXNativeTarget "MapSnapUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				3B7EEA0E2F1E938E00F667B6 /* Debug */,
+				3B7EEA0F2F1E938E00F667B6 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		3B31B1F22F2000DB006B9DE9 /* MapPresentation */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = MapPresentation;
+		};
+		3B31B1F42F2000DB006B9DE9 /* SaveData */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = SaveData;
+		};
+		3B31B1F62F2000DB006B9DE9 /* SaveDomain */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = SaveDomain;
+		};
+		3B31B1F82F2000DB006B9DE9 /* SavePresentation */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = SavePresentation;
+		};
+		3B35D0A52F1EB99F000DAE4E /* CoreData */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = CoreData;
+		};
+		3BAFF3812F1EC8BA00AC3B53 /* MapData */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = MapData;
+		};
+		3BAFF3832F1EC8C100AC3B53 /* MapDomain */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = MapDomain;
+		};
+/* End XCSwiftPackageProductDependency section */
+	};
+	rootObject = 3B7EE9D82F1E938B00F667B6 /* Project object */;
+}
