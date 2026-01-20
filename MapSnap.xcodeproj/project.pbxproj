@@ -131,7 +131,8 @@
 		3B7EE9D72F1E938B00F667B6 = {
 			isa = PBXGroup;
 			children = (
-				3BB09B572F1E973900E8ABE3 /* Modules */,
+				3B35D0A72F1EB9AC000DAE4E /* Core */,
+				3B31B1FA2F20013E006B9DE9 /* Features */,
 				3B7EE9E22F1E938C00F667B6 /* MapSnap */,
 				3B7EE9F62F1E938E00F667B6 /* MapSnapTests */,
 				3B7EEA002F1E938E00F667B6 /* MapSnapUITests */,
@@ -191,15 +192,6 @@
 			children = (
 			);
 			name = Frameworks;
-			sourceTree = "<group>";
-		};
-		3BB09B572F1E973900E8ABE3 /* Modules */ = {
-			isa = PBXGroup;
-			children = (
-				3B31B1FA2F20013E006B9DE9 /* Features */,
-				3B35D0A72F1EB9AC000DAE4E /* Core */,
-			);
-			path = Modules;
 			sourceTree = "<group>";
 		};
 /* End PBXGroup section */
